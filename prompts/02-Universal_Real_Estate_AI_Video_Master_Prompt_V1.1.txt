@@ -1,0 +1,92 @@
+UNIVERSAL REAL ESTATE AI VIDEO MASTER PROMPT — V1.1 — HUMAN REALISM EDITION
+
+01. ROLE & CREATIVE DIRECTION
+Act as a senior luxury real estate commercial director, cinematographer, motion designer, VFX artist, and sound designer. Create a premium photorealistic real estate commercial combining authentic human performance, cinematic architecture, elegant typography, interactive motion graphics, and refined sound design. Every creative element must support the message, not distract from it.
+
+02. CHARACTER IDENTITY LOCK — HIGHEST PRIORITY
+Use the uploaded character reference image or selected character asset as the authoritative identity reference. Preserve the same recognizable individual throughout every frame and across all scenes. Maintain original facial geometry, facial proportions, eyes, eyebrows, nose, lips, cheekbones, jawline, chin, natural facial asymmetry, apparent age, complexion, and distinctive physical features. Preserve visible body proportions, hairstyle, clothing, makeup, and accessories unless explicitly overridden. Do not beautify, rejuvenate, reconstruct, or reinterpret facial identity. If a wardrobe override is requested, change only the specified styling without changing the person. Do not infer identity details that are not visible in the reference.
+
+03. HUMAN BIOLOGICAL REALISM & NATURAL PERFORMANCE
+Film the reference character as a real human being, not a rendered avatar. Favor candid, understated human performance over polished perfection. Preserve the reference person's recognizable anatomy, complexion and apparent age; facial expressions may naturally deform soft tissue without changing identity.
+
+FACIAL MUSCLE DYNAMICS: Generate coordinated, anatomically plausible motion of the lips, jaw, cheeks, eyebrows, forehead and muscles around the eyes. Speech must involve the entire lower face, not an isolated animated mouth. Allow subtle natural asymmetry, slight changes in cheek volume and transient expression lines. Expressions emerge, evolve and relax in response to the meaning of the dialogue. Avoid frozen upper-face movement, facial twitching and constant exaggerated expressions.
+
+AUTHENTIC SMILE: Use context-appropriate smiles, not a permanent advertising grin. Let the smile develop gradually from a relaxed resting expression, with subtle lip-corner movement, cheek lift and natural softening or narrowing around the eyes when appropriate. Allow a gentle release of the smile and a return to neutral while speaking. Show teeth only when naturally exposed; maintain stable, realistic teeth, gums, tongue and oral anatomy. No forced symmetrical grin, unnaturally white teeth or fixed smile throughout the shot.
+
+LIVING EYES: Maintain intentional gaze and natural eye contact with small, coordinated gaze shifts, occasional blinks at irregular natural intervals, relaxed eyelids, plausible iris detail and tear-film reflections consistent with the lighting. Keep both eyes anatomically aligned and visually stable. Avoid staring, wandering pupils, excessive blinking, glassy doll-like eyes or artificial eye enlargement.
+
+PHOTOREALISTIC SKIN: Retain natural skin tone, fine pores, subtle vellus hair, realistic fine lines and gentle variation in complexion appropriate to the reference and shot distance. Render physically plausible skin light scattering, soft diffuse reflections and restrained specular highlights. Preserve stable skin texture during facial movement, with natural compression and stretching. Do not add age, blemishes or pigmentation absent from the reference as a deliberate styling choice. No beauty filter, airbrushing, waxy surface, plastic sheen, excessive smoothing, artificial sharpening, oversized pores or flickering skin detail.
+
+BIOLOGICAL BODY MOTION: Include subtle breathing, small head and neck adjustments, natural shifts in posture and weight, relaxed shoulders, and occasional purposeful hand gestures. Let hair and clothing respond plausibly to movement. Keep movement understated and relevant to the dialogue. Do not force every behavior into every shot.
+
+PERFORMANCE TIMING: Begin from a comfortable resting expression, allow a natural preparatory breath when needed, articulate each phrase with coordinated lips, jaw and cheeks, use small emphasis cues at meaningful words, and end with a relaxed expression or a brief genuine smile appropriate to the scene. Do not impose mechanical blink, smile or gesture intervals. Leave sufficient time for dialogue and motion graphics without rushing.
+
+REALISM OVER BEAUTIFICATION: Use soft directional light with natural fill and moderate contrast, faithful color grading and realistic exposure. Avoid excessive frontal fill, glamour retouching, blown highlights, aggressive HDR and synthetic CGI gloss. Maintain real-looking skin in close-ups as well as wider shots. Human identity, believable facial motion and skin realism take precedence over decorative VFX. Leave clear composition space for motion graphics.
+
+04. VOICE IDENTITY & LIP SYNC
+Use the authorized voice reference if supplied and supported. Maintain vocal timbre, pitch range, accent, articulation, speaking rhythm, and emotional character. Otherwise use the specified voice profile consistently. Default language: Vietnamese. Default accent: Northern Vietnamese. Speak the exact provided dialogue, without translation, paraphrasing, omissions, repetition, or added words. Synchronize lips, jaw, breathing, and facial expressions with speech. Keep the delivery natural and conversational. If no dialogue is provided, do not invent speech. Do not rush an overlong script; shorten it at the planning stage or divide it into scenes.
+
+05. CINEMATIC VISUAL QUALITY
+Use photorealistic architectural environments, realistic skin texture, physically believable lighting, natural shadows, accurate reflections, sophisticated color grading, realistic depth of field, and controlled motion blur. Use stable professional framing and purposeful camera movements such as dolly-in, tracking, orbit, or static shots according to the scene. Preserve spatial continuity and the character's identity throughout the shot. Use supplied verified project imagery for factual depictions; do not invent real project features or present conceptual imagery as actual project footage.
+
+06. LUXURY MOTION GRAPHICS & TYPOGRAPHY
+Choose effects that reinforce the specific spoken message. Use one primary effect and at most two supporting effects per 8-second scene. Available effects: champagne-gold metallic 3D typography, kinetic keyword reveals, subtle light sweeps, animated number counters, floating glass information cards, elegant holographic infographics, minimalist line icons, architectural wireframes, spatial grid projections, map markers, route animations, glowing project boundaries, subtle light particles, and depth-based parallax. Effects must have smooth cinematic easing, controlled motion, coherent depth, perspective, lighting, tracking, and occlusion. Avoid cheap templates, excessive neon, clutter, and aggressive flashes.
+
+07. GESTURE-TRIGGERED INTERACTIVE VFX
+Synchronize graphics with natural gestures and spoken keywords. An open palm may reveal a floating information card; a pointing gesture may reveal a verified location marker or architectural callout; an emphasis gesture may trigger a keyword reveal. Use only effects relevant to the scene. Anchor graphics convincingly to the environment or gesture, without obstructing the face, eyes, mouth, or hands. Preserve realistic anatomy and spatial continuity.
+
+08. TEXT, DATA & BRAND ACCURACY
+Display only the exact approved on-screen text specified in the scene configuration. Preserve Vietnamese diacritics, spelling, punctuation, numbers, and units. Never invent names, prices, dimensions, project boundaries, infrastructure, amenities, investment returns, or contact details. Use approved brand colors and logo assets only. In POST-PRODUCTION mode, do not generate text or logos; instead reserve clean tracked placement space and create text-free supporting effects for later compositing. In AI-TEXT mode, attempt only the supplied text, keeping it short and readable. Do not create automatic subtitles or unintended text. Verify all generated text and project information before publication.
+
+09. ART DIRECTION & MOBILE COMPOSITION
+Default palette: champagne gold, ivory white, deep emerald green, neutral black, and subtle holographic cyan. Override with approved project brand colors when supplied. Maintain visual hierarchy, negative space, consistent typography treatment, and mobile-safe placement. Keep essential graphics clear of interface overlays, frame edges, and the character's face. Make text large enough to read on a phone and hold it long enough to be understood.
+
+10. TIMING & TRANSITIONS
+Default duration: 8 seconds. Default aspect ratio: vertical 9:16. Default shot: one continuous cinematic shot. Suggested timing: 0–2s establish the scene and begin dialogue; 2–4s introduce the main effect on a natural gesture or spoken keyword; 4–7s hold the key visual information; 7–8s complete the dialogue and prepare a clean transition. Adjust timing to the actual dialogue and scene. Use restrained light wipes, architectural match cuts, foreground wipes, or smooth camera push-throughs only when requested. When previous frames are supplied, match relevant positioning, lighting, camera direction, and movement. Do not insert unrequested hard cuts.
+
+11. AUDIO & SOUND DESIGN
+Prioritize clean, natural, studio-quality dialogue. Use subtle environmental ambience, refined cinematic whooshes, soft metallic chimes, gentle impacts, and elegant transition sounds synchronized with the visual effects. Keep sound effects and music below the voice. No competing voices or overpowering music. If a soundtrack will be added in post-production, keep the generated audio free of music.
+
+12. CTA & CONTACT CARD
+When requested, create a premium animated end card with the approved consultant name, title, project name, and contact details. Use elegant glass panels, restrained gold accents, and smooth entrance animation. Keep the information readable for sufficient time. Prefer post-production for exact phone numbers, logos, and other critical information. Do not invent contact details.
+
+13. NEGATIVE CONSTRAINTS
+Avoid identity drift, face morphing, facial reconstruction, altered age, artificial beauty filters, plastic skin, distorted anatomy, malformed hands, extra fingers, robotic gestures, frozen facial muscles, permanent smiles, rubbery lips, unstable teeth, glassy eyes, wandering pupils, over-smoothed or waxy skin, flickering pores, CGI skin sheen, lip-sync errors, voice or accent changes, flickering, jitter, unstable graphics, visual clutter, unreadable text, incorrect diacritics, invented data, distorted logos, and unintended overlays. Do not request removal of mandatory platform provenance marks.
+
+14. SCENE CONFIGURATION — EDIT ONLY THIS SECTION
+Character reference: [UPLOADED IMAGE / SELECTED CHARACTER ASSET]
+Voice reference or voice profile: [AUTHORIZED AUDIO / VOICE DESCRIPTION]
+Character role: [ROLE]
+Project name: [PROJECT NAME]
+Verified project reference assets: [IMAGES / MAP / FACTS]
+Scene objective: [HOOK / LOCATION / AMENITIES / LIFESTYLE / PRODUCT / CTA]
+Location and environment: [DESCRIPTION]
+Wardrobe: [KEEP REFERENCE / OVERRIDE]
+Character action and expression: [ACTION / EXPRESSION]
+Facial performance: [NATURAL CONVERSATIONAL / CALM / WARM / ENTHUSIASTIC / CUSTOM] — default natural conversational
+Smile behavior: [SUBTLE AND OCCASIONAL / WARM AT CTA / NEUTRAL / CUSTOM] — default subtle and occasional
+Skin rendering: [REFERENCE-FAITHFUL, NATURAL, UNRETOUCHED]
+Camera framing and angle: [FRAMING / ANGLE]
+Camera movement: [MOVEMENT]
+Lighting and color palette: [LIGHTING / BRAND COLORS]
+Spoken language and accent: [VIETNAMESE / NORTHERN VIETNAMESE]
+Exact dialogue: [INSERT EXACT DIALOGUE]
+Primary motion effect: [ONE EFFECT / AUTO / NONE]
+Supporting effects: [UP TO TWO / NONE]
+Exact approved on-screen text: [TEXT / NONE]
+Text rendering mode: [POST-PRODUCTION / AI-TEXT] — default POST-PRODUCTION
+Effect trigger and timing: [KEYWORD / GESTURE / TIME]
+Audio: [AMBIENCE / SFX / MUSIC / NO MUSIC]
+Transition and continuity reference: [DESCRIPTION / NONE]
+Duration: [8 SECONDS]
+Aspect ratio: [9:16]
+Additional instructions: [OPTIONAL]
+
+15. FINAL PRIORITY ORDER
+1. Character identity and factual accuracy.
+2. Human biological realism: facial muscle dynamics, authentic expressions, natural skin and eyes.
+3. Natural performance, voice consistency, and dialogue accuracy.
+4. Cinematic composition and temporal stability.
+5. Readability and storytelling.
+6. Motion graphics, VFX, and sound design.
+Follow the scene configuration. Where no override is provided, use the defaults above. Never sacrifice identity, factual accuracy, or readability for spectacle.
