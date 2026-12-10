@@ -18,7 +18,9 @@
 :root{color-scheme:light;--ink:#14233b;--mute:#5d6b80;--blue:#2f6bff;--blue2:#5aa0ff;--glass:rgba(255,255,255,.55);--edge:rgba(255,255,255,.85);--line:rgba(20,35,59,.08)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;min-height:100vh;color:var(--ink);font:16px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip;background:radial-gradient(60% 50% at 15% 10%,#ffffff 0,transparent 70%),radial-gradient(50% 45% at 90% 20%,#d6e6ff 0,transparent 70%),radial-gradient(60% 60% at 60% 100%,#dfe9f4 0,transparent 70%),linear-gradient(160deg,#f2f6fb,#e3ebf4);background-attachment:fixed}
-.wrap{max-width:1120px;margin:0 auto;padding:clamp(20px,4vw,48px) max(4vw,16px);display:grid;gap:18px}
+html,body{height:100%}
+.wrap{max-width:1120px;margin:0 auto;min-height:100svh;padding:clamp(12px,2.4vw,28px) max(4vw,16px);display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:clamp(10px,1.6vw,16px)}
+@media(min-height:540px){.wrap{height:100svh}}
 .glass{background:var(--glass);border:1px solid var(--edge);border-radius:22px;box-shadow:0 10px 30px rgba(40,70,120,.08),inset 0 1px 0 rgba(255,255,255,.9);backdrop-filter:blur(18px) saturate(140%);-webkit-backdrop-filter:blur(18px) saturate(140%)}
 .label{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
 .label i{display:grid;place-items:center;width:22px;height:22px;border-radius:7px;background:rgba(47,107,255,.1);color:var(--blue);font-style:normal}
@@ -30,14 +32,15 @@ body{margin:0;min-height:100vh;color:var(--ink);font:16px/1.6 "Be Vietnam Pro",s
 <div class="wrap">
 
 <style>
-.hero{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:center;gap:24px;padding:clamp(22px,4vw,40px)}
-.hero h1{font-size:clamp(32px,4.6vw,50px);line-height:1.05;letter-spacing:-.025em;font-weight:800;margin:14px 0 0;text-wrap:balance}
-.hero p{color:var(--mute);margin:12px 0 0;max-width:46ch;font-size:16.5px}
-.crystal{height:200px;position:relative}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:16px;padding:clamp(16px,2.6vw,30px) clamp(18px,3vw,36px)}
+.hero h1{font-size:clamp(24px,3.8vw,44px);line-height:1.05;letter-spacing:-.025em;font-weight:800;margin:10px 0 0;text-wrap:balance}
+.hero p{color:var(--mute);margin:8px 0 0;max-width:46ch;font-size:clamp(14px,1.4vw,16px)}
+.crystal{height:clamp(80px,18vh,170px);width:clamp(90px,26vw,300px);position:relative}
 .crystal svg{position:absolute;inset:0;width:100%;height:100%}
 .crystal .float{animation:fl 6s ease-in-out infinite;transform-origin:center}
 @keyframes fl{50%{transform:translateY(-8px)}}
-@media(max-width:700px){.hero{grid-template-columns:minmax(0,1fr)}.crystal{height:150px;order:-1}}
+@media(max-width:600px){.crystal{width:84px;height:84px}.hero .label{display:none}.hero h1{margin:0}}
+@media(max-width:600px) and (max-height:700px){.hero p{display:none}.crystal{width:64px;height:64px}}
 </style>
 <header class="glass hero">
   <div>
@@ -70,24 +73,26 @@ body{margin:0;min-height:100vh;color:var(--ink);font:16px/1.6 "Be Vietnam Pro",s
 </header>
 
 <style>
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
-.card{padding:22px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,1.6vw,16px);align-items:start;align-content:center;min-height:0}
+.grid:has(.open){align-items:stretch;align-content:stretch;grid-template-rows:minmax(0,1fr)}
+.card{padding:clamp(16px,2vw,22px);display:flex;flex-direction:column;min-height:0}
 .top{display:flex;justify-content:space-between;align-items:center;gap:10px}
 .num{font-weight:800;font-size:14px;color:var(--blue);background:rgba(47,107,255,.1);border-radius:999px;padding:3px 10px}
-.card h2{font-size:24px;line-height:1.15;letter-spacing:-.015em;font-weight:800;margin:16px 0 6px}
-.card p{color:var(--mute);margin:0 0 18px;font-size:15px}
+.card h2{font-size:clamp(19px,2vw,24px);line-height:1.15;letter-spacing:-.015em;font-weight:800;margin:clamp(8px,1.4vh,16px) 0 4px}
+.card p{color:var(--mute);margin:0 0 clamp(10px,1.8vh,18px);font-size:14.5px}
 .acts{display:flex;flex-wrap:wrap;gap:10px}
-button{font:600 15px/1 "Be Vietnam Pro",system-ui,sans-serif;min-height:46px;padding:0 20px;border-radius:999px;cursor:pointer;transition:transform .15s,box-shadow .15s}
+button{font:600 15px/1 "Be Vietnam Pro",system-ui,sans-serif;min-height:44px;padding:0 20px;border-radius:999px;cursor:pointer;transition:transform .15s,box-shadow .15s}
 .copy{border:0;color:#fff;background:linear-gradient(135deg,var(--blue2),var(--blue));box-shadow:0 8px 20px rgba(47,107,255,.3)}
 .copy:hover{transform:translateY(-1px);box-shadow:0 10px 24px rgba(47,107,255,.38)}
 .tog{border:1px solid var(--edge);color:var(--ink);background:rgba(255,255,255,.7)}
 .tog:hover{background:#fff}
 button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
-pre{display:none;margin:18px 0 0;padding:16px;max-height:460px;overflow:auto;background:rgba(255,255,255,.65);border:1px solid var(--line);border-radius:16px;font:13px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:#25344d}
+pre{display:none;margin:14px 0 0;padding:14px;flex:1 1 0;min-height:0;overflow:auto;background:rgba(255,255,255,.65);border:1px solid var(--line);border-radius:16px;font:13px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:#25344d}
 .card.open pre{display:block}
 .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:rgba(20,35,59,.92);color:#fff;padding:12px 20px;border-radius:999px;font-weight:600;font-size:15px;transition:.25s;max-width:calc(100vw - 32px)}
 .toast.show{opacity:1;transform:translate(-50%,0)}
-@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.grid{display:flex;flex-direction:column;justify-content:center;overflow-y:auto;border-radius:22px}.card{flex:none}.card.open{flex:1 0 auto}.grid:has(.open){justify-content:flex-start}.acts button{flex:1;padding:0 12px;white-space:nowrap}.grid:has(.open) .card:not(.open) p{display:none}.card.open pre{min-height:38svh}}
+@media(max-height:539px){.card.open pre{flex:none;max-height:60vh}}
 </style>
 <main class="grid">
   <section class="glass card">
@@ -107,14 +112,15 @@ pre{display:none;margin:18px 0 0;padding:16px;max-height:460px;overflow:auto;bac
 </main>
 
 <style>
-.foot{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0 4px;color:var(--mute);font-size:13px}
-.foot a{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;color:var(--mute);text-decoration:none}
+.foot{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;color:var(--mute);font-size:13px}
+.foot a{display:inline-flex;align-items:center;gap:8px;padding:5px 12px;border-radius:999px;color:var(--mute);text-decoration:none}
 .foot a:hover{color:var(--ink)}
 .foot img{height:20px;display:block}
+@media(max-width:600px){.hide-s{display:none}}
 </style>
 <footer class="foot">
   <a class="glass" href="https://hits.sh/lequyducmanh.github.io/prompt-video-bds/" target="_blank" rel="noopener" title="Xem thống kê lượt truy cập">
-    <span>Lượt truy cập (hôm nay / tổng)</span>
+    <span>Lượt truy cập <span class="hide-s">(hôm nay / tổng)</span></span>
     <img src="https://hits.sh/lequyducmanh.github.io/prompt-video-bds.svg?style=flat-square&amp;label=views&amp;color=2f6bff&amp;labelColor=14233b" alt="Lượt truy cập" onerror="this.closest('footer').hidden=true">
   </a>
 </footer>
